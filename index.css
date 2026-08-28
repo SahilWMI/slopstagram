@@ -1,0 +1,80 @@
+html, body {
+    margin: 0 auto;
+    padding: 0;
+    font-size: 12px;
+    font-family: Source-Sans-3,sans-serif;
+    background-color: #EDEDED;
+    max-width: 375px;
+}
+
+/* typography */
+p {
+    margin: 0;
+}
+
+.name {
+    font-weight: bold;
+}
+/* layout */
+
+/* header */
+.header {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    border-bottom: 1px solid rgb(184, 183, 183);
+}
+.logo {
+    height: 50px;
+    width: auto;
+}
+.avatar {
+    width: auto;
+    height: 34px;
+    border-radius: 50%;
+}
+/* main */
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    row-gap: 25px;
+}
+.user-content {
+    background-color: #ffffff;
+}
+.user-content .avatar {
+    margin-right: 7px;
+}
+.user-info {
+    display: flex;
+    padding: 10px;
+}
+.post-img {
+    margin: 0;
+    height: 375px;
+    width: 100%;
+}
+/* post detail */
+.post-detail {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 21px 0 16px 13px;
+}
+
+.icon-wrap {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+i:hover{
+    opacity: 50%;
+}
+
+.likes {
+    margin-bottom: 1rem;
+}
+.liked {
+    color: red;
+}
